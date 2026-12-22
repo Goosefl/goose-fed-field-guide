@@ -1,0 +1,60 @@
+{
+  "asset": "governance-decision-tree",
+  "version": "0.1",
+  "last_updated": "2026-12-19",
+  "fields": {
+    "id": {
+      "type": "string",
+      "required": true,
+      "unique": true,
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "branch": {
+      "type": "enum",
+      "required": true,
+      "values": [
+        "Organizational archetype",
+        "Data-access route"
+      ]
+    },
+    "condition": {
+      "type": "string",
+      "required": true
+    },
+    "outcome": {
+      "type": "string",
+      "required": true
+    },
+    "named_example": {
+      "type": "string",
+      "required": true
+    },
+    "scope_notes": {
+      "type": "string",
+      "required": true
+    },
+    "related_entries": {
+      "type": "array",
+      "required": true
+    },
+    "source_entry": {
+      "type": "string",
+      "required": true
+    },
+    "source_url": {
+      "type": "string",
+      "required": true,
+      "format": "url"
+    },
+    "source_note": {
+      "type": "string",
+      "required": true
+    },
+    "last_verified": {
+      "type": "string",
+      "required": true,
+      "format": "YYYY-MM-DD"
+    }
+  },
+  "notes": "One row per governance path; conditions and outcomes are sourced, not instructions or legal advice; related_entries and source_entry match library.json."
+}

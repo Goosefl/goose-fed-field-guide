@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use Goose Fed, please cite it as below."
+title: "Goose Fed: A Curated Field Guide of Federated Architectures"
+version: "1.0"
+date-released: "2026-12-22"
+license: CC-BY-4.0
+doi: "10.5281/zenodo.25541197"
+url: "https://goosefl.com/fed/"
+repository-code: "https://github.com/Goosefl/goose-fed-field-guide"
+abstract: "A curated field guide of federated architectures: 201 entries across 24 concepts, with four machine-readable datasets covering policy instruments, architecture patterns, frameworks and governance paths."
+authors:
+  - family-names: Grillaert
+    given-names: Katie
+    affiliation: "Goose FL (Equitable Labs, Inc.)"
+publisher:
+  name: "Goose FL (Equitable Labs, Inc.)"
+type: dataset

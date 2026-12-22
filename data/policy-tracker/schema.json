@@ -1,0 +1,93 @@
+{
+  "asset": "policy-tracker",
+  "version": "0.1",
+  "last_updated": "2026-12-19",
+  "fields": {
+    "id": {
+      "type": "string",
+      "required": true,
+      "unique": true,
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "jurisdiction": {
+      "type": "string",
+      "required": true
+    },
+    "instrument": {
+      "type": "string",
+      "required": true
+    },
+    "short_name": {
+      "type": "string",
+      "required": true
+    },
+    "type": {
+      "type": "enum",
+      "required": true,
+      "values": [
+        "Regulation",
+        "Statute",
+        "Rules",
+        "Policy",
+        "Guidance",
+        "Recommendation",
+        "Principles",
+        "Treaty",
+        "Declaration",
+        "Initiative"
+      ]
+    },
+    "status": {
+      "type": "enum",
+      "required": true,
+      "values": [
+        "In force",
+        "Partially in force",
+        "Adopted",
+        "Guidance",
+        "Voluntary",
+        "Opened for signature"
+      ]
+    },
+    "date": {
+      "type": "string",
+      "required": true,
+      "format": "ISO-8601 (YYYY, YYYY-MM, YYYY-MM-DD)"
+    },
+    "date_basis": {
+      "type": "string",
+      "required": true
+    },
+    "scope": {
+      "type": "string",
+      "required": true
+    },
+    "fl_relevance": {
+      "type": "string",
+      "required": true
+    },
+    "key_provisions": {
+      "type": "string",
+      "required": true
+    },
+    "entry_id": {
+      "type": "string",
+      "required": true
+    },
+    "source_url": {
+      "type": "string",
+      "required": true,
+      "format": "url"
+    },
+    "source_note": {
+      "type": "string",
+      "required": true
+    },
+    "last_verified": {
+      "type": "string",
+      "required": true,
+      "format": "YYYY-MM-DD"
+    }
+  },
+  "notes": "One row per instrument; entry_id links to library.json; source_url is the catalogued official page/PDF; no subjective ratings or commentary."
+}

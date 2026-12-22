@@ -1,0 +1,198 @@
+[
+  {
+    "id": "centralized-fl",
+    "pattern": "Centralized (server-orchestrated) FL",
+    "topology": "Central server with client devices; star overlay",
+    "data_partition": "Horizontal (sample-partitioned)",
+    "communication": "Round-based model download and update upload; synchronous or asynchronous variants",
+    "trust_assumptions": "Centralized aggregation depends on server trust",
+    "privacy_mechanisms": "Model updates are visible unless protected; secure aggregation and differential privacy are surveyed mitigations",
+    "deployment_setting": "Cross-device and cross-silo federations",
+    "documented_limitations": "Communication cost, stragglers, system heterogeneity and server trust; privacy leakage during model updates",
+    "representative_entries": [
+      "fedavg-origin",
+      "bonawitz-scale",
+      "kairouz-open-problems",
+      "cross-silo-fl"
+    ],
+    "source_entry": "kairouz-open-problems",
+    "source_note": "Kairouz et al. 2021; Ji Liu et al. 2022 Table 1; Nasim et al. 2025.",
+    "last_verified": "2026-12-19",
+    "source_url": "https://arxiv.org/abs/1912.04977"
+  },
+  {
+    "id": "cross-device-fl",
+    "pattern": "Cross-device FL",
+    "topology": "Central orchestration over mobile or edge devices; client count can reach millions",
+    "data_partition": "Horizontal (sample-partitioned)",
+    "communication": "Intermittent wireless links; round-based updates",
+    "trust_assumptions": "Coordinator orchestrates rounds; devices can drop out",
+    "privacy_mechanisms": "Secure aggregation in the Bonawitz et al. system; client updates carry privacy risk",
+    "deployment_setting": "Mobile and edge devices",
+    "documented_limitations": "Client availability, stragglers, bandwidth and battery constraints; statistical and system heterogeneity",
+    "representative_entries": [
+      "bonawitz-scale",
+      "kairouz-open-problems",
+      "anarchic-fl"
+    ],
+    "source_entry": "bonawitz-scale",
+    "source_note": "Bonawitz et al. 2019; Kairouz et al. 2021; Huang et al. 2022; Yang et al. 2022.",
+    "last_verified": "2026-12-19",
+    "source_url": "https://arxiv.org/abs/1902.01046v2"
+  },
+  {
+    "id": "cross-silo-fl",
+    "pattern": "Cross-silo FL",
+    "topology": "Server-client star or ring overlay; two to a hundred organizations",
+    "data_partition": "Horizontal (sample-partitioned)",
+    "communication": "Round-based updates over reliable wired networks",
+    "trust_assumptions": "Participating organizations; centralized aggregation depends on server trust",
+    "privacy_mechanisms": "Homomorphic encryption may be preferred over differential privacy in cross-silo applications",
+    "deployment_setting": "Cross-institution collaborations",
+    "documented_limitations": "Statistical heterogeneity and privacy; business competition and coalition formation have received little attention",
+    "representative_entries": [
+      "cross-silo-fl",
+      "topology-throughput",
+      "communication-backends"
+    ],
+    "source_entry": "cross-silo-fl",
+    "source_note": "Huang et al. 2022; Marfoq et al. 2020; Ziashahabi et al. 2026.",
+    "last_verified": "2026-12-19",
+    "source_url": "https://arxiv.org/abs/2206.12949"
+  },
+  {
+    "id": "hierarchical-fl",
+    "pattern": "Hierarchical FL",
+    "topology": "Multi-tier network with clients, intermediate aggregation nodes and a higher-level server",
+    "data_partition": "Horizontal (sample-partitioned)",
+    "communication": "Hierarchical aggregation across tiers",
+    "trust_assumptions": "Hierarchical aggregation is recorded with server trust",
+    "privacy_mechanisms": "Model updates cross tiers; privacy mechanisms are not specified in the cited survey table",
+    "deployment_setting": "Edge and IoT networks",
+    "documented_limitations": "Medium implementation complexity; supports unbalanced data and high latency; server trust",
+    "representative_entries": [
+      "emerging-fl-taxonomy",
+      "raim-hierarchical",
+      "nasim-principles-components"
+    ],
+    "source_entry": "emerging-fl-taxonomy",
+    "source_note": "Ji Liu et al. 2022 Table 1; Zuo et al. 2025; Nasim et al. 2025.",
+    "last_verified": "2026-12-19",
+    "source_url": "https://arxiv.org/abs/2104.14362"
+  },
+  {
+    "id": "decentralized-fl",
+    "pattern": "Decentralized (peer-to-peer) FL",
+    "topology": "Peer-to-peer clients without a central server",
+    "data_partition": "Horizontal (sample-partitioned)",
+    "communication": "Peer-to-peer model exchange; high-latency operation in the cited survey table",
+    "trust_assumptions": "Decentralized aggregation has no server trust",
+    "privacy_mechanisms": "Permissioned blockchain coordinates onboarding and parameter merging in Swarm Learning; raw data stays local",
+    "deployment_setting": "Cross-device and edge networks; clinical research consortia",
+    "documented_limitations": "High implementation complexity; cited survey table records no unbalanced-data support; high-latency support; no central server trust",
+    "representative_entries": [
+      "emerging-fl-taxonomy",
+      "swarm-learning",
+      "kairouz-open-problems"
+    ],
+    "source_entry": "emerging-fl-taxonomy",
+    "source_note": "Ji Liu et al. 2022 Table 1; Warnat-Herresthal et al. 2021; Kairouz et al. 2021.",
+    "last_verified": "2026-12-19",
+    "source_url": "https://arxiv.org/abs/2104.14362"
+  },
+  {
+    "id": "vertical-fl",
+    "pattern": "Vertical FL",
+    "topology": "Parties hold different features for the same sample set; active party holds labels and passive parties hold features",
+    "data_partition": "Vertical (feature-partitioned)",
+    "communication": "Private set intersection for entity alignment, then intermediate results and gradients",
+    "trust_assumptions": "Active party holds labels and the global module; parties exchange intermediate results and gradients",
+    "privacy_mechanisms": "Private set intersection for entity alignment; privacy attacks and defenses are surveyed",
+    "deployment_setting": "Cross-silo collaborations with shared sample sets",
+    "documented_limitations": "Entity alignment; collaborative inference required; privacy attacks and defenses surveyed",
+    "representative_entries": [
+      "vfl-concepts",
+      "yang-concept-applications"
+    ],
+    "source_entry": "vfl-concepts",
+    "source_note": "Yang Liu et al. 2024; Yang et al. 2019.",
+    "last_verified": "2026-12-19",
+    "source_url": "https://arxiv.org/abs/2211.12814"
+  },
+  {
+    "id": "split-learning",
+    "pattern": "Split learning",
+    "topology": "Model split between client and server; client trains lower layers and server trains upper layers",
+    "data_partition": "Split model (no raw data exchange)",
+    "communication": "Intermediate representations and gradients; synchronization optional",
+    "trust_assumptions": "Server observes intermediate representations; model parameters are not shared in split learning",
+    "privacy_mechanisms": "Split learning reveals intermediate representations; hybrid split-federated learning reveals intermediate representations and model parameters (survey Table III)",
+    "deployment_setting": "Edge-computing IoT systems",
+    "documented_limitations": "Intermediate-representation exposure; communication cost 2pq + ηNK with synchronization or 2pq without; most techniques assume static splits and centralized servers",
+    "representative_entries": [
+      "split-federated-edge"
+    ],
+    "source_entry": "split-federated-edge",
+    "source_note": "Duan et al. 2022, Sensors 22(16):5983; Table I; Table III; Section VI.",
+    "last_verified": "2026-12-19",
+    "source_url": "https://arxiv.org/abs/2207.09611v1"
+  },
+  {
+    "id": "blockchain-fl",
+    "pattern": "Blockchain-enabled FL",
+    "topology": "Blockchain and smart contracts replace central server control over round management, client selection, evaluation and aggregation",
+    "data_partition": "Horizontal (sample-partitioned)",
+    "communication": "On-chain transactions and off-chain storage (InterPlanetary File System in the reference architecture)",
+    "trust_assumptions": "Smart-contract coordination; consensus mechanisms and trust models vary",
+    "privacy_mechanisms": "Decentralized identifiers and on-chain coordination; privacy properties depend on the design",
+    "deployment_setting": "IoT and multi-party FL; reference architecture implemented and verified on Sepolia and Ganache; performance evaluation left to future work",
+    "documented_limitations": "Performance evaluation left to future work; smart-contract deployment cost 0.0274 ETH on Sepolia in the reference implementation; scalability, storage, security and incentives remain open challenges",
+    "representative_entries": [
+      "bcf-l-reference-arch",
+      "bcf-l-survey"
+    ],
+    "source_entry": "bcf-l-reference-arch",
+    "source_note": "Goh et al. 2023, IEEE Access 11:145747–145762; Rangwala et al. 2026.",
+    "last_verified": "2026-12-19",
+    "source_url": "https://arxiv.org/abs/2306.10841"
+  },
+  {
+    "id": "tee-fl",
+    "pattern": "TEE-assisted FL",
+    "topology": "Client-side trusted execution environments and a server-side enclave for aggregation",
+    "data_partition": "Horizontal (sample-partitioned)",
+    "communication": "FL update exchange; local training and aggregation run inside enclaves",
+    "trust_assumptions": "Trust placed in hardware trusted execution environments on clients and server",
+    "privacy_mechanisms": "Enclave-protected local training and secure aggregation; PPFL lowers property-inference AUC to about 0.5 and membership-inference precision to 0.506–0.507, while reconstruction MSE rises to about 1.3 from 0.017 (AlexNet) and 0.008 (VGG9) in end-to-end FL",
+    "deployment_setting": "Cross-device and cross-silo; Arm TrustZone clients and Intel SGX server in PPFL",
+    "documented_limitations": "Enclave memory constraints; hardware trust assumptions; VM-based Intel TDX adds at most 1.5× overhead across 100 rounds in one benchmark",
+    "representative_entries": [
+      "ppfl",
+      "tee-vm-performance",
+      "fl-confidential-cloud"
+    ],
+    "source_entry": "ppfl",
+    "source_note": "Mo et al. 2021, MobiSys '21; Casella 2025, arXiv:2501.11558.",
+    "last_verified": "2026-12-19",
+    "source_url": "https://arxiv.org/abs/2104.14380"
+  },
+  {
+    "id": "federated-analytics",
+    "pattern": "Federated analytics",
+    "topology": "Analysis travels to distributed data holders; aggregate results returned",
+    "data_partition": "Distributed data sources",
+    "communication": "Analysis code or queries sent to data holders; aggregate results returned",
+    "trust_assumptions": "Data stewardship remains local; data holders run the analysis",
+    "privacy_mechanisms": "Privacy-preserving federated epidemiological analysis and a governance and privacy layer in the five-layer framework",
+    "deployment_setting": "Health data spaces and non-communicable disease surveillance",
+    "documented_limitations": "Terminology is fragmented; the review is an overview rather than a detailed qualitative analysis; some studies may be missed (author-stated)",
+    "representative_entries": [
+      "federated-analytics-ehds",
+      "health-ai-regulatory-continuity"
+    ],
+    "source_entry": "federated-analytics-ehds",
+    "source_note": "Carinci et al. 2026, Frontiers in Public Health 14:1911992; Sections 3.1, 4.4–4.5.",
+    "last_verified": "2026-12-19",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13543158/"
+  }
+]

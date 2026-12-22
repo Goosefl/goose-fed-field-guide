@@ -1,0 +1,161 @@
+[
+  {
+    "id": "consortium",
+    "branch": "Organizational archetype",
+    "condition": "Collaborative data market with decentralized infrastructure and shared intellectual-property ownership",
+    "outcome": "Consortium archetype",
+    "named_example": "Federated Tumor Segmentation: 71 sites across 6 continents",
+    "scope_notes": "Framework developed inductively from an expert workshop with 15 experts and post-workshop interviews; authors describe the approach as preliminary with no post-data analysis.",
+    "related_entries": [
+      "governance-decision-framework"
+    ],
+    "source_entry": "governance-decision-framework",
+    "source_note": "Barbereau et al. 2025, Data & Policy 7:e53; Sections 3–4; Table 3.",
+    "last_verified": "2026-12-19",
+    "source_url": "https://doi.org/10.1017/dap.2025.10020"
+  },
+  {
+    "id": "in-house",
+    "branch": "Organizational archetype",
+    "condition": "Competitive setting with centralized architecture and proprietary model ownership",
+    "outcome": "In-house archetype",
+    "named_example": "Gboard, Google's virtual keyboard",
+    "scope_notes": "Framework developed inductively from an expert workshop and post-workshop interviews; authors describe the approach as preliminary with no post-data analysis.",
+    "related_entries": [
+      "governance-decision-framework"
+    ],
+    "source_entry": "governance-decision-framework",
+    "source_note": "Barbereau et al. 2025, Data & Policy 7:e53; Section 4.1; Section 5.",
+    "last_verified": "2026-12-19",
+    "source_url": "https://doi.org/10.1017/dap.2025.10020"
+  },
+  {
+    "id": "anticipated-archetypes",
+    "branch": "Organizational archetype",
+    "condition": "Orchestration is delegated or organized beyond the consortium and in-house archetypes",
+    "outcome": "Joint venture; third-party orchestrator; decentralized autonomous organization",
+    "named_example": "Financial market authority or central bank; decentralized autonomous organization described as more speculative",
+    "scope_notes": "The authors identify these as anticipated archetypes; the decentralized autonomous organization is described as more speculative.",
+    "related_entries": [
+      "governance-decision-framework"
+    ],
+    "source_entry": "governance-decision-framework",
+    "source_note": "Barbereau et al. 2025, Data & Policy 7:e53; Section 4.1.",
+    "last_verified": "2026-12-19",
+    "source_url": "https://doi.org/10.1017/dap.2025.10020"
+  },
+  {
+    "id": "federated-learning",
+    "branch": "Data-access route",
+    "condition": "Raw data cannot leave data holders and model training across clients is required",
+    "outcome": "Federated learning",
+    "named_example": "Cross-device and cross-silo federations",
+    "scope_notes": "Privacy leakage during model updates is a documented limitation; centralized aggregation depends on server trust.",
+    "related_entries": [
+      "kairouz-open-problems",
+      "fedavg-origin",
+      "bonawitz-scale",
+      "cross-silo-fl"
+    ],
+    "source_entry": "kairouz-open-problems",
+    "source_note": "Kairouz et al. 2021; Nasim et al. 2025; Ji Liu et al. 2022 Table 1; FedAvg (McMahan et al. 2017); Bonawitz et al. 2019.",
+    "last_verified": "2026-12-19",
+    "source_url": "https://arxiv.org/abs/1912.04977"
+  },
+  {
+    "id": "federated-analytics",
+    "branch": "Data-access route",
+    "condition": "Only aggregate results are needed and raw data remains with data holders",
+    "outcome": "Federated analytics",
+    "named_example": "Non-communicable disease surveillance in the European Health Data Space (scoping review)",
+    "scope_notes": "Review maps distributed regression, analytical infrastructures and privacy-preserving epidemiological analysis; terminology is fragmented and the review is an overview rather than a detailed qualitative analysis.",
+    "related_entries": [
+      "federated-analytics-ehds"
+    ],
+    "source_entry": "federated-analytics-ehds",
+    "source_note": "Carinci et al. 2026, Frontiers in Public Health 14:1911992; Abstract; Sections 3.1, 4.4–4.5.",
+    "last_verified": "2026-12-19",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13543158/"
+  },
+  {
+    "id": "trusted-research-environment",
+    "branch": "Data-access route",
+    "condition": "Approved researchers need sensitive record-level data in a controlled setting",
+    "outcome": "Trusted research environment / code-to-data",
+    "named_example": "OpenSAFELY",
+    "scope_notes": "The Five Safes framework does not define how to make decisions and gives no priority to any dimension; OpenSAFELY runs analysis code inside NHS EHR supplier data centers and returns aggregate outputs; coverage depends on EHR supplier participation.",
+    "related_entries": [
+      "five-safes",
+      "opensafely",
+      "serp"
+    ],
+    "source_entry": "five-safes",
+    "source_note": "Ritchie 2017, Five Safes, Section 2; OpenSAFELY platform documentation; SeRP documentation.",
+    "last_verified": "2026-12-19",
+    "source_url": "https://doi.org/10.5281/zenodo.897820"
+  },
+  {
+    "id": "data-intermediary",
+    "branch": "Data-access route",
+    "condition": "Organizations need neutral data intermediation or cooperative structures for data sharing",
+    "outcome": "Data intermediation service or data cooperative",
+    "named_example": "Data intermediation services under the EU Data Governance Act",
+    "scope_notes": "Article 12 requires a separate legal person, non-discriminatory access, interoperability and security measures; the regulation establishes a notification and supervisory framework for data intermediation services.",
+    "related_entries": [
+      "eu-data-intermediation",
+      "data-intermediaries-facct"
+    ],
+    "source_entry": "eu-data-intermediation",
+    "source_note": "Regulation (EU) 2022/868; Article 12; applies from 24 September 2023; Powar et al. 2025.",
+    "last_verified": "2026-12-19",
+    "source_url": "https://digital-strategy.ec.europa.eu/en/policies/data-governance-act"
+  },
+  {
+    "id": "consent-infrastructure",
+    "branch": "Data-access route",
+    "condition": "Consent must be captured and managed across services or organizations",
+    "outcome": "Consent infrastructure / Consent Manager",
+    "named_example": "Consent Managers under the India DPDP Rules, 2025",
+    "scope_notes": "Consent Manager applicants must be companies incorporated in India with net worth of at least ₹2 crore; the DPDP Rules commence in phases; X-Road provides message routing, authentication, encryption and logging with no centralized broker.",
+    "related_entries": [
+      "dpdp-rules-2025",
+      "x-road"
+    ],
+    "source_entry": "dpdp-rules-2025",
+    "source_note": "Gazette G.S.R. 846(E), 13 November 2025; PIB note 17 November 2025; X-Road documentation.",
+    "last_verified": "2026-12-19",
+    "source_url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=156054&ModuleId=3"
+  },
+  {
+    "id": "sovereign-data-space",
+    "branch": "Data-access route",
+    "condition": "Policy-governed cross-border data sharing among sovereign participants",
+    "outcome": "Sovereign data space",
+    "named_example": "Federated policy-governed architecture for sovereign European data spaces (Lamo et al. 2026)",
+    "scope_notes": "The reference architecture is conceptual, with no prototype deployment, benchmark or formal verification; alignment with reference initiatives is at function level, not standards conformance; the model relies on participants operating conformant policy enforcement points.",
+    "related_entries": [
+      "sovereign-data-spaces-arch",
+      "eu-data-intermediation"
+    ],
+    "source_entry": "sovereign-data-spaces-arch",
+    "source_note": "Lamo et al. 2026, Open Research Europe, version 1.0; Method and findings; Limitations and scope.",
+    "last_verified": "2026-12-19",
+    "source_url": "https://doi.org/10.12688/openreseurope.24687.1"
+  },
+  {
+    "id": "indigenous-data-governance",
+    "branch": "Data-access route",
+    "condition": "Indigenous peoples' data and knowledge governance",
+    "outcome": "Indigenous data sovereignty: OCAP and UNDRIP",
+    "named_example": "First Nations principles of OCAP; United Nations Declaration on the Rights of Indigenous Peoples",
+    "scope_notes": "OCAP applies specifically to First Nations; UNDRIP was adopted by the UN General Assembly on 13 September 2007 and is a declaration; OCAP and PCAP are registered trademarks of the First Nations Information Governance Centre.",
+    "related_entries": [
+      "ocap",
+      "undrip"
+    ],
+    "source_entry": "ocap",
+    "source_note": "FNIGC OCAP page; UN General Assembly resolution 61/295, adopted 13 September 2007.",
+    "last_verified": "2026-12-19",
+    "source_url": "https://fnigc.ca/ocap-training/"
+  }
+]
