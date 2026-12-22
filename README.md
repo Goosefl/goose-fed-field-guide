@@ -1,6 +1,6 @@
 # Goose Fed
 
-Companion repository for **Goose Fed: A Curated Field Guide of Federated Architectures**, published by Goose FL (Equitable Labs, Inc.).
+Companion repository for **Goose Fed: A Curated Field Guide of Federated Architectures**, published by Goose FL.
 
 - Field guide: <https://goosefl.com/fed/>
 - DOI: [10.5281/zenodo.25541197](https://doi.org/10.5281/zenodo.25541197)
@@ -53,4 +53,4 @@ Open an issue to suggest a missing paper, an update to a policy entry, or a corr
 
 ## License
 
-Content and datasets are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), the same license as the Zenodo record. Goose Fed is published by Goose FL (Equitable Labs, Inc.).
+Content and datasets are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), the same license as the Zenodo record. Goose Fed is published by Goose FL.
